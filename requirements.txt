@@ -2,7 +2,6 @@ torch
 torchvision
 timm
 transformers
-peft
 scikit-learn
 pandas
 numpy
@@ -11,7 +10,4 @@ seaborn
 pillow
 imagehash
 streamlit
-onnx
-onnxruntime
-pytest
 pyyaml
