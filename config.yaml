@@ -12,13 +12,14 @@ training:
   weight_decay: 0.01
   scheduler: CosineAnnealing
   mixed_precision: true
+  selection_metric: validation macro-F1 (best checkpoint)
 models:
   small_cnn: {epochs: 10, lr: 0.001, pretrained: false}
-  effnet_b0: {epochs: 8, lr: 0.0003, pretrained: true}
-  vit_small: {epochs: 8, lr: 0.0001, pretrained: true}
-hardware: "fill in: e.g. Colab T4 GPU"
+  effnet_b0: {epochs: 5, lr: 0.0003, pretrained: true}
+  vit_small: {epochs: 5, lr: 0.0001, pretrained: true}
+hardware: "Colab T4 GPU (main runs); Kaggle T4 GPU (EfficientNet-B0 learning-rate sweep)"
 dataset:
-  name: PlantVillage
-  source_url: "fill in"
-  date_accessed: "fill in"
-  licence: "fill in (copy exactly from the dataset page)"
+  name: PlantVillage (colour images)
+  source_url: "https://www.kaggle.com/datasets/abdallahalidev/plantvillage-dataset"
+  date_accessed: "WRITE THE DATE YOU DOWNLOADED IT"
+  licence: "CC BY-NC-SA 4.0"
